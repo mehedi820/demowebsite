@@ -27,6 +27,9 @@ nav{
 .log img{
     width: 40px; border-style: solid; border-radius: 50%; 
 }
+#body{
+     margin: 0px auto; max-width: 800px;
+}
 /*.p{
     padding-top: ; position:;
 }
@@ -39,9 +42,17 @@ nav{
 .p div ul li{
     padding: 3px; width: auto;
 }*/
-
-.pd{
-    color: aqua; padding-top: 100px; text-align: center;
+.document1{
+    display: flex; width: 400px; margin-top: 70px;
+}
+.document1 li{
+    position: relative; text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; width: 300px; padding: 20px;
+}
+.document1 li a{
+    text-decoration: none; display: block; color: aqua;
+}
+.document1 li:hover{
+    background-color: rgb(58, 121, 100);
 }
 footer{
     display: flex; margin: 100% auto; max-width: 800px; background-color: rgb(85, 84, 84); margin-bottom: 0px;
