@@ -58,7 +58,7 @@ nav{
      max-width: 800px; padding: 15px 0px; color: black; margin: -60px auto; display: block; position: relative; background-color:aliceblue; border-radius: 5px; 
 }
 #authBox{
-    display: block; width: 800px; background-color: gray; 
+    display: block; background-color: gray; 
 }
 .user{
     margin: 65px auto; background-color: rgb(156, 206, 247); padding: 10px; max-width: 780px; border-radius: 10px;
