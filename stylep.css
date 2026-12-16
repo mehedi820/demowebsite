@@ -43,10 +43,10 @@ nav{
     padding: 3px; width: auto;
 }*/
 .document1{
-    display: flex; margin-top: 70px; background-color: rgb(39, 39, 39); max-width: 600px; margin: 70px auto;
+    display: flex; margin-top: 70px; background-color: rgb(39, 39, 39); max-width: 475px; margin: 70px auto;
 }
 .document1 li{
-     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; width: 200px; padding: 20px;
+     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px;  margin-left: -19px; min-width: 150px;
 }
 .document1 li a{
     text-decoration: none; display: block; color: aqua; 
