@@ -73,9 +73,21 @@ nav{
     background-color: rgb(58, 121, 100);
 }
 }
+.document3{
+    display: block; background-color: rgb(39, 39, 39); max-width: 650px; margin: 10px auto; margin-top: -100px; height: 300px;
+}
+.document3 div{
+    text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 415px;
+}
+.document3 div a{
+    text-decoration: none; display: block; color: aqua; 
+}
+.document3 div:hover{
+    background-color: rgb(58, 121, 100);
+}
 @media(max-width: 600px){
   .document3{
-    display: block; background-color: rgb(39, 39, 39); max-width: 600px; margin: 10px auto; margin-top: -120px; height: 300px;
+    display: block; background-color: rgb(39, 39, 39); max-width: 600px; margin: 10px auto; margin-top: -100px; height: 300px;
 }
 .document3 div{
     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 415px;
@@ -86,18 +98,6 @@ nav{
 .document3 div:hover{
     background-color: rgb(58, 121, 100);
 }  
-}
-.document3{
-    display: block; background-color: rgb(39, 39, 39); max-width: 650px; margin: 10px auto; margin-top: -140px; height: 300px;
-}
-.document3 div{
-    text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 415px;
-}
-.document3 div a{
-    text-decoration: none; display: block; color: aqua; 
-}
-.document3 div:hover{
-    background-color: rgb(58, 121, 100);
 }
 footer{
     display: flex; margin: 100% auto; max-width: 800px; background-color: rgb(85, 84, 84); margin-bottom: 0px;
