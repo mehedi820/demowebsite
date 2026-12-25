@@ -16,7 +16,7 @@ nav{
      padding-left: 10px; padding-right: 4%; 
 }
 .nav a{
-    text-decoration: none; color: aliceblue;
+    text-decoration: none; color: aqua;
 }
 .nav :hover{
     color: aqua;
@@ -43,11 +43,13 @@ nav{
     padding: 3px; width: auto;
 }*/
 .document2{
-    display: flex; background-color: rgb(39, 39, 39); max-width: 650px; margin: 70px auto; padding: 10px;
+    display: flex; background-color: rgb(39, 39, 39); max-width: 800px; margin: 70px auto; padding: 5px;
 }
-
+.document2 ul{
+    margin: 0px auto; 
+}
 .document2 li{
-     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; margin-left: -1px; padding: 20px; min-width: 230px;
+     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 250px; 
 }
 .document2 li a{
     text-decoration: none; display: block; color: aqua; 
@@ -64,10 +66,10 @@ nav{
     }
 }
 .document3{
-    display: block; background-color: rgb(39, 39, 39); max-width: 650px; margin: -70px auto; padding: 10px;
+    display: block; background-color: rgb(39, 39, 39); max-width: 800px; margin: -70px auto; padding: 5px;
 }
 .document3 div{
-    text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 415px;
+    text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 500px;
 }
 .document3 div a{
     text-decoration: none; display: block; color: aqua; 
