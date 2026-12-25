@@ -65,7 +65,7 @@ nav{
         padding-left: -10px;
     }
     .document2 li{
-    min-width: 180px; margin-left: -10px;
+        width: 180px; margin-left: -10px;
     }
 }
 .document3{
