@@ -13,13 +13,13 @@ nav{
     display: flex; position: absolute; right: 0; padding-right: 70px;
 }
 .nav {
-     padding-left: 10px; padding-right: 4%; 
+     padding: 10px;
 }
 .nav a{
     text-decoration: none; color: aqua;
 }
 .navi a{
-    text-decoration: none; color: aliceblue; padding-left: 10px; padding-right: 4%; 
+    text-decoration: none; color: aliceblue; padding: 10px;
 }
 .navi a:hover{
     color: rgb(73, 121, 121);
