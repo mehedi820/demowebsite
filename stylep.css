@@ -57,14 +57,14 @@ nav{
 }
 @media(max-width: 600px){
     .document2{
-    display: flex; background-color: rgb(39, 39, 39); max-width: 800px; margin: 130px auto;
+    display: flex; background-color: rgb(39, 39, 39); max-width: 600px; margin: 120px auto;
 }
     }
 .document2 ul{
     align-items: center; justify-content: center; margin: 10px auto;
 }
     .document2 li{
-     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px;  margin-left: -19px; min-width: 170px;
+     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; min-width: 200px;
 }
 .document2 li a{
     text-decoration: none; display: block; color: aqua; 
@@ -72,6 +72,20 @@ nav{
 .document2 li:hover{
     background-color: rgb(58, 121, 100);
 }
+}
+@media(max-width: 600px){
+  .document3{
+    display: block; background-color: rgb(39, 39, 39); max-width: 600px; margin: 10px auto; margin-top: -140px; height: 300px;
+}
+.document3 div{
+    text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; width: 415px;
+}
+.document3 div a{
+    text-decoration: none; display: block; color: aqua; 
+}
+.document3 div:hover{
+    background-color: rgb(58, 121, 100);
+}  
 }
 .document3{
     display: block; background-color: rgb(39, 39, 39); max-width: 650px; margin: 10px auto; margin-top: -140px; height: 300px;
