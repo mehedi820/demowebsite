@@ -19,7 +19,7 @@ nav{
     text-decoration: none; color: aqua;
 }
 .navi a{
-    text-decoration: none; color: aliceblue; padding-left: 10px; padding-right: 4%;
+    text-decoration: none; color: aliceblue; padding-left: 10px; 
 }
 .navi a:hover{
     color: rgb(73, 121, 121);
