@@ -18,8 +18,11 @@ nav{
 .nav a{
     text-decoration: none; color: aqua;
 }
-.nav :hover{
-    color: aqua;
+.navi a{
+    text-decoration: none; color: aliceblue;
+}
+.navi a:hover{
+    color: rgb(73, 121, 121);
 }
 .log{
     padding-left: 5px;
