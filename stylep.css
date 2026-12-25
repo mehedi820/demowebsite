@@ -56,8 +56,11 @@ nav{
     background-color: rgb(58, 121, 100);
 }
 @media(max-width: 600px){
+    .document2 ul{
+        padding-left: -10px;
+    }
     .document2 li{
-    min-width: 190px;
+    min-width: 180px; 
     }
 }
 .document3{
