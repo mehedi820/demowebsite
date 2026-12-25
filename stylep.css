@@ -59,6 +59,10 @@ nav{
     .document2{
     display: flex; background-color: rgb(39, 39, 39); max-width: 800px; margin: 130px auto;
 }
+    }
+.document2 ul{
+    align-items: center; justify-content: center; margin: 10px auto;
+}
     .document2 li{
      text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px;  margin-left: -19px; min-width: 170px;
 }
