@@ -18,6 +18,9 @@ nav{
 .nav a{
     text-decoration: none; color: aqua;
 }
+.nav {
+     padding-left: 10px; padding-right: 4%; 
+}
 .navi a{
     text-decoration: none; color: aliceblue;
 }
