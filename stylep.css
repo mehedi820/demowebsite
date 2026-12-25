@@ -47,7 +47,7 @@ nav{
 }
 
 .document2 li{
-     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; min-width: 230px;
+     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; margin-left: -1px; padding: 20px; min-width: 230px;
 }
 .document2 li a{
     text-decoration: none; display: block; color: aqua; 
