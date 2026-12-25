@@ -13,7 +13,7 @@ nav{
     display: flex; position: absolute; right: 0; padding-right: 70px;
 }
 .nav {
-     padding-left: 10px; padding-right: 4%; 
+     padding: 10px;
 }
 .nav a{
     text-decoration: none; color: aqua;
