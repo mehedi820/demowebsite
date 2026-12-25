@@ -57,14 +57,14 @@ nav{
 }
 @media(max-width: 600px){
     .document2{
-    display: flex; background-color: rgb(39, 39, 39); max-width: 600px; margin: 100px auto;
+    display: flex; background-color: rgb(39, 39, 39); max-width: 600px; margin: 85px auto;
 }
     }
 .document2 ul{
-    align-items: center; justify-content: center; margin: 10px auto;
+    align-items: center; justify-content: center; margin: 0px auto;
 }
     .document2 li{
-     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; min-width: 185px;
+     text-align: center; list-style: none; background-color: rgb(72, 102, 98); border-radius: 10px; margin: 10px auto; padding: 20px; min-width: 185px; margin-left:-19px;
 }
 .document2 li a{
     text-decoration: none; display: block; color: aqua; 
