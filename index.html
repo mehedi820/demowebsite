@@ -7,29 +7,6 @@
     <link rel="stylesheet" href="stylei.css">
     <link rel="icon" type="image/png" href="Logot.png">
 </head>
-<script>
-  const videos = document.querySelectorAll('video');
-
-  // Ekta play korle onno gulo pause hobe
-  videos.forEach(video => {
-    video.addEventListener('play', () => {
-      videos.forEach(other => {
-        if (other !== video) other.pause();
-      });
-    });
-  });
-
-  // Scroll kore screen er baire gele pause hobe
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting && !document.fullscreenElement) {
-        entry.target.pause();
-      }
-    });
-  }, { threshold: 0.25 });
-
-  videos.forEach(video => observer.observe(video));
-</script>
 <body>
     <header>
         <div class="head">
@@ -76,5 +53,28 @@
             <li><a href=""><img src="instagram(1).png"></a></li>
         </ul>
     </footer>
+<script>
+  const videos = document.querySelectorAll('video');
+
+  // Ekta play korle onno gulo pause hobe
+  videos.forEach(video => {
+    video.addEventListener('play', () => {
+      videos.forEach(other => {
+        if (other !== video) other.pause();
+      });
+    });
+  });
+
+  // Scroll kore screen er baire gele pause hobe
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting && !document.fullscreenElement) {
+        entry.target.pause();
+      }
+    });
+  }, { threshold: 0.25 });
+
+  videos.forEach(video => observer.observe(video));
+</script>
 </body>
 </html>
