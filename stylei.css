@@ -68,7 +68,7 @@ video{
         display: block;
     }
     video{
-        max-width: fit-content; margin: 5px 1px;
+        max-width: 598px; margin: 5px 1px;
     }
 }
 footer{
