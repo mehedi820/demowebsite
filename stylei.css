@@ -63,12 +63,15 @@ nav{
 video{
     max-width: 396px; margin: 1px auto;
 }
-@media (max-width:600px) {
-    .contentarea{
+@media (max-width: 600px) {
+    .contentarea {
         display: block;
     }
-    video{
-        max-width: 598px; margin: 5px 1px;
+    .contentarea video {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 5px 0;
     }
 }
 footer{
