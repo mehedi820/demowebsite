@@ -8,6 +8,29 @@
     <link rel="icon" type="image/png" href="Logot.png">
 </head>
 <body>
+<script>
+  const videos = document.querySelectorAll('video');
+
+  // Ekta play korle onno gulo pause hobe
+  videos.forEach(video => {
+    video.addEventListener('play', () => {
+      videos.forEach(other => {
+        if (other !== video) other.pause();
+      });
+    });
+  });
+
+  // Scroll kore screen er baire gele pause hobe
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting && !document.fullscreenElement) {
+        entry.target.pause();
+      }
+    });
+  }, { threshold: 0.25 });
+
+  videos.forEach(video => observer.observe(video));
+</script>
     <header>
         <div class="head">
             <div class="h">MEHEDI_BD</div>
@@ -24,30 +47,19 @@
         <div class="logo"><img src="mh.png" width="150px"></div>
         <div class="salam">Assalamu Aliqum Owa Rahmatullahi Owabarakatuh</div>
     </div>
-    <div id="BODY">
         <div class="body">
             .   Name: Mehedi Hasan<br>
             .   Email: mehedihasanmh4439@gmail.com<br>
             .   Phone: 01332762273<br>
         </div>
-
-        <!-- Login / Signup box -->
-        <div class="user" id="authBox">
-            <input id="email" type="email" placeholder="Email"><br>
-            <input id="password" type="password" placeholder="Password (6+ character)"><br>
-            <button id="signupBtn">Sign up</button>
-            <button id="loginBtn">Login</button>
-            <p id="msg" style="color:red"></p>
-        </div>
-
-        <!-- Login korar por ei box dekhabe -->
-        <div id="appBox" style="display:none; color:white; margin-top:40px">
-            <p>Welcome, <b id="who"></b> <button id="logoutBtn">Logout</button></p>
-            <button id="likeBtn">👍 Like</button>
-            <span id="count">0</span> likes
-        </div>
+    <div class="contentarea">
+        <video controls preload="metadata" playsinline>
+            <source src="Kalima.mp4#t=0.5" type="video/mp4">
+        </video>
+        <video controls preload="metadata" playsinline>
+            <source src="Khabar.mp4#t=0.5" type="video/mp4">
+        </video>
     </div>
-
     <footer>
         <ul class="footer">
             <li><b>Contract</b></li>
@@ -64,89 +76,5 @@
             <li><a href=""><img src="instagram(1).png"></a></li>
         </ul>
     </footer>
-
-<script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import {
-  getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword,
-  signOut, onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import {
-  getFirestore, doc, getDoc, setDoc, deleteDoc,
-  collection, getCountFromServer
-} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-
-const firebaseConfig = {
-  apiKey: "AIzaSyDlxUyaFehxhdiVB9EWIpDHS94ceaH7XG4",
-  authDomain: "like-count-eee61.firebaseapp.com",
-  projectId: "like-count-eee61",
-  storageBucket: "like-count-eee61.firebasestorage.app",
-  messagingSenderId: "843855615024",
-  appId: "1:843855615024:web:8a8701df05d23c7b1709f5"
-};
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const $ = id => document.getElementById(id);
-
-const errText = e => ({
-  "auth/email-already-in-use": "Ei email diye account already ache",
-  "auth/invalid-email": "Email thik nai",
-  "auth/weak-password": "Password komport 6 character dao",
-  "auth/invalid-credential": "Email ba password bhul",
-  "auth/missing-password": "Password din",
-  "auth/api-key-not-valid.-please-pass-a-valid-api-key.": "Firebase API key bhul"
-}[e.code] || (e.code + " : " + e.message));
-
-async function refreshLikes(user) {
-  try {
-    const snap = await getCountFromServer(collection(db, "likes"));
-    $("count").textContent = snap.data().count;
-    const mine = await getDoc(doc(db, "likes", user.uid));
-    $("likeBtn").textContent = mine.exists() ? "❤️ Liked" : "👍 Like";
-  } catch (e) { console.error(e); }
-}
-
-onAuthStateChanged(auth, user => {
-  if (user) {
-    $("authBox").style.display = "none";
-    $("appBox").style.display = "block";
-    $("who").textContent = user.email;
-    refreshLikes(user);
-  } else {
-    $("authBox").style.display = "block";
-    $("appBox").style.display = "none";
-  }
-});
-
-$("signupBtn").addEventListener("click", async () => {
-  try {
-    await createUserWithEmailAndPassword(auth, $("email").value, $("password").value);
-    $("msg").textContent = "";
-  } catch (e) { $("msg").textContent = errText(e); }
-});
-
-$("loginBtn").addEventListener("click", async () => {
-  try {
-    await signInWithEmailAndPassword(auth, $("email").value, $("password").value);
-    $("msg").textContent = "";
-  } catch (e) { $("msg").textContent = errText(e); }
-});
-
-$("logoutBtn").addEventListener("click", () => signOut(auth));
-
-$("likeBtn").addEventListener("click", async () => {
-  const user = auth.currentUser;
-  if (!user) return;
-  try {
-    const ref = doc(db, "likes", user.uid);
-    const mine = await getDoc(ref);
-    if (mine.exists()) await deleteDoc(ref);
-    else await setDoc(ref, { uid: user.uid, at: Date.now() });
-    refreshLikes(user);
-  } catch (e) { alert(errText(e)); }
-});
-</script>
 </body>
 </html>
